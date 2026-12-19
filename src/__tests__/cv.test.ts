@@ -50,7 +50,7 @@ describe("cvData shape", () => {
 
   it("has all skills categories populated", () => {
     const { skills } = cvData;
-    expect(skills.management.length).toBeGreaterThan(0);
+    expect(skills.architecture.length).toBeGreaterThan(0);
     expect(skills.backend.length).toBeGreaterThan(0);
     expect(skills.ai.length).toBeGreaterThan(0);
     expect(skills.frontend.length).toBeGreaterThan(0);
@@ -64,6 +64,30 @@ describe("cvData shape", () => {
       for (const locale of LOCALES) {
         expect(lang.language[locale]).toBeTruthy();
         expect(lang.level[locale]).toBeTruthy();
+      }
+    }
+  });
+});
+
+describe("cvData consistency with the corrected CV", () => {
+  it("has Spoki starting January 2026 and GISCE-TI ending January 2026", () => {
+    const spoki = cvData.experience.find((job) => job.company === "Spoki");
+    const gisce = cvData.experience.find((job) => job.company === "Gisce-TI");
+    expect(spoki?.start).toEqual({ year: 2026, month: 1 });
+    expect(gisce?.end).toEqual({ year: 2026, month: 1 });
+  });
+
+  it("is based in Saint-Julien-en-Genevois, not Girona", () => {
+    expect(cvData.personalInfo.location).toContain("Saint-Julien-en-Genevois");
+  });
+
+  it("shows projects localized for all three locales", () => {
+    expect(cvData.projects.length).toBeGreaterThan(0);
+    for (const project of cvData.projects) {
+      expect(project.name).toBeTruthy();
+      expect(project.tech.length).toBeGreaterThan(0);
+      for (const locale of LOCALES) {
+        expect(project.description[locale]).toBeTruthy();
       }
     }
   });

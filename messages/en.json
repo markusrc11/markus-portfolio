@@ -11,6 +11,7 @@
   },
   "Nav": {
     "skills": "Skills",
+    "projects": "Projects",
     "experience": "Experience",
     "education": "Education",
     "contact": "Contact"
@@ -21,15 +22,15 @@
     "experience": "Professional Experience",
     "education": "Education",
     "languages": "Languages",
-    "projects": "Side Projects",
+    "projects": "Projects",
     "contact": "Get in touch"
   },
   "Contact": {
-    "body": "I'm open to senior backend and AI engineering roles, remote or relocation. The fastest way to reach me is email.",
+    "body": "I'm open to Senior Backend / AI Software Engineer roles in Switzerland, France or remote in Europe. The fastest way to reach me is email.",
     "email": "Email me"
   },
   "Skills": {
-    "management": "Management",
+    "architecture": "Architecture",
     "backend": "Backend",
     "ai": "AI / ML",
     "frontend": "Frontend",

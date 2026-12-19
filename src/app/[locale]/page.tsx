@@ -20,7 +20,6 @@ export default function HomePage() {
           <Summary />
           <Skills />
           <Experience />
-          {/* Projects renders nothing until cvData.projects has entries (TODO) */}
           <Projects />
           <Education />
           <Contact />

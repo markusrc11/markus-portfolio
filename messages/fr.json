@@ -11,6 +11,7 @@
   },
   "Nav": {
     "skills": "Compétences",
+    "projects": "Projets",
     "experience": "Expérience",
     "education": "Formation",
     "contact": "Contact"
@@ -21,15 +22,15 @@
     "experience": "Expérience Professionnelle",
     "education": "Éducation",
     "languages": "Langues",
-    "projects": "Projets Personnels",
+    "projects": "Projets",
     "contact": "Contact"
   },
   "Contact": {
-    "body": "Je suis ouvert à des postes senior en backend et ingénierie IA, en télétravail ou avec relocalisation. Le moyen le plus rapide de me joindre est l'email.",
+    "body": "Je suis ouvert à des postes Senior Backend / AI Software Engineer en Suisse, en France ou en télétravail en Europe. Le moyen le plus rapide de me joindre est l'email.",
     "email": "Écrivez-moi"
   },
   "Skills": {
-    "management": "Management",
+    "architecture": "Architecture",
     "backend": "Backend",
     "ai": "IA / ML",
     "frontend": "Frontend",
