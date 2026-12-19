@@ -13,9 +13,9 @@ export const cvData = {
     }
   },
   professionalSummary: {
-    en: "Software engineer with 6+ years shipping production systems end-to-end — from an AWS route-optimization engine to a live multilingual GenAI product. I work across backend services, cloud infrastructure and LLM-powered features, and I care about systems that stay correct under real-world load.",
-    es: "Ingeniero de software con más de 6 años construyendo sistemas en producción de principio a fin — desde un motor de optimización de rutas en AWS hasta un producto GenAI multilingüe en producción. Trabajo en servicios backend, infraestructura cloud y funcionalidades basadas en LLM, y me importa que los sistemas sigan siendo correctos bajo carga real.",
-    fr: "Ingénieur logiciel avec plus de 6 ans à livrer des systèmes en production de bout en bout — d'un moteur d'optimisation d'itinéraires sur AWS à un produit GenAI multilingue en production. Je travaille sur les services backend, l'infrastructure cloud et les fonctionnalités basées sur les LLM, en veillant à ce que les systèmes restent fiables sous charge réelle."
+    en: "I build software that has to work in the real world: AI agents answering WhatsApp conversations in several languages, an Android app reading electricity meters in the field, a route engine for 50+ trucks on AWS. 6+ years across backend, mobile and applied AI — Python, Django/FastAPI, Celery and Redis underneath, LLMs where they earn their place. I like owning a feature end to end and leaving it tested, observable and boring to operate.",
+    es: "Construyo software que tiene que funcionar en el mundo real: agentes de IA respondiendo conversaciones de WhatsApp en varios idiomas, una app Android leyendo contadores eléctricos en campo, un motor de rutas para más de 50 camiones en AWS. Más de 6 años entre backend, móvil e IA aplicada — Python, Django/FastAPI, Celery y Redis por debajo, LLM donde aportan de verdad. Me gusta llevar una funcionalidad de principio a fin y dejarla testeada, observable y aburrida de operar.",
+    fr: "Je construis des logiciels qui doivent fonctionner dans le monde réel : des agents IA répondant à des conversations WhatsApp en plusieurs langues, une app Android relevant des compteurs électriques sur le terrain, un moteur d'itinéraires pour plus de 50 camions sur AWS. Plus de 6 ans entre backend, mobile et IA appliquée — Python, Django/FastAPI, Celery et Redis en dessous, les LLM là où ils apportent vraiment. J'aime porter une fonctionnalité de bout en bout et la laisser testée, observable et ennuyeuse à exploiter."
   },
   skills: {
     // Skill items are kept language-invariant on purpose (industry terms).
@@ -218,9 +218,9 @@ export const cvData = {
     {
       name: "FlowPilates",
       description: {
-        en: "Pilates class booking and payments platform: Stripe checkout with verified webhooks, deduplication and reconciliation, concurrency-safe reservations and a production-readiness test suite. Engineering showcase is public; the product code is private.",
-        es: "Plataforma de reservas y pagos de clases de Pilates: checkout de Stripe con webhooks verificados, deduplicación y reconciliación, reservas seguras ante concurrencia y suite de tests orientada a producción. El showcase de ingeniería es público; el código del producto es privado.",
-        fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit est privé."
+        en: "Pilates class booking and payments platform: Stripe checkout with verified webhooks, deduplication and reconciliation, concurrency-safe reservations and a production-readiness test suite. The engineering showcase is public; the product code stays private ahead of its real launch.",
+        es: "Plataforma de reservas y pagos de clases de Pilates: checkout de Stripe con webhooks verificados, deduplicación y reconciliación, reservas seguras ante concurrencia y suite de tests orientada a producción. El showcase de ingeniería es público; el código del producto se mantiene privado de cara a su lanzamiento real.",
+        fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit reste privé en vue de son lancement réel."
       },
       tech: ["FastAPI", "React", "PostgreSQL", "Redis", "Celery", "Stripe"],
       url: "https://github.com/markusrc11/lainePilates-showcase"
@@ -228,9 +228,9 @@ export const cvData = {
     {
       name: "MeterApp (case study)",
       description: {
-        en: "Android app for reading electricity meters in the field. Bluetooth probes got slow as readings grew, so we adapted a basic USB library instead of building from zero and kept both transports: 60% faster readings, used by 70% of clients.",
-        es: "App Android para leer contadores eléctricos en campo. Las sondas Bluetooth se volvían lentas al crecer las lecturas, así que adaptamos una librería USB básica en vez de construir desde cero y mantuvimos ambos transportes: 60 % menos tiempo de lectura, usada por el 70 % de los clientes.",
-        fr: "App Android de relevé de compteurs électriques sur le terrain. Les sondes Bluetooth devenaient lentes quand les relevés grossissaient : nous avons adapté une bibliothèque USB basique plutôt que de partir de zéro, en gardant les deux transports — 60 % de temps de relevé en moins, utilisée par 70 % des clients."
+        en: "Android app field technicians use to read electricity meters through probes, over Bluetooth or USB cable. I led its development: when Bluetooth transfers slowed down as readings grew, we adapted a basic USB library and kept both options — 60% faster readings, and 70% of clients were using it when I left.",
+        es: "App Android que usan los técnicos de campo para leer contadores eléctricos con sondas, por Bluetooth o cable USB. Lideré su desarrollo: cuando las transferencias Bluetooth se volvieron lentas al crecer las lecturas, adaptamos una librería USB básica y mantuvimos ambas opciones — 60 % menos tiempo de lectura, y la usaba el 70 % de los clientes cuando me fui.",
+        fr: "App Android utilisée par les techniciens de terrain pour relever les compteurs électriques via des sondes, en Bluetooth ou par câble USB. J'ai dirigé son développement : quand les transferts Bluetooth sont devenus lents avec la taille des relevés, nous avons adapté une bibliothèque USB basique en gardant les deux options — 60 % de temps de relevé en moins, et 70 % des clients l'utilisaient à mon départ."
       },
       tech: ["Kotlin", "Java", "Android", "Bluetooth", "USB"]
     }
