@@ -9,9 +9,9 @@ import { cvData } from "@/data/cv";
 const { personalInfo } = cvData;
 
 const CV_BY_LOCALE: Record<string, string> = {
-  en: "/cv_en_marc_ruiz.pdf",
-  es: "/cv_es_marc_ruiz.pdf",
-  fr: "/cv_fr_marc_ruiz.pdf",
+  en: "/EN_CV%20-%20Marc%20Ruiz.pdf",
+  es: "/CV_ES%20-%20Marc%20Ruiz.pdf",
+  fr: "/FR_CV%20-%20Marc%20Ruiz.pdf",
 };
 
 const containerVariants = {
