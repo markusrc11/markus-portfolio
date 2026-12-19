@@ -11,7 +11,7 @@ type SkillCategory = keyof typeof cvData.skills;
 const categoryOrder: SkillCategory[] = [
   "ai",
   "backend",
-  "management",
+  "architecture",
   "frontend",
   "infrastructure",
   "databases",

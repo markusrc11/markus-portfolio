@@ -5,7 +5,7 @@ export const cvData = {
     name: "Marc Ruiz",
     nickname: "@markusrc11",
     role: "Backend & AI Software Engineer",
-    location: "Girona, Spain",
+    location: "Saint-Julien-en-Genevois, France — near Geneva",
     contact: {
       email: "markusrc11@gmail.com",
       phone: "+34 661 755 451",
@@ -20,9 +20,9 @@ export const cvData = {
   },
   skills: {
     // Skill items are kept language-invariant on purpose (industry terms).
-    management: ["Product Lifecycle Management", "Roadmap Planning", "Technical Leadership", "KPI Definition"],
-    backend: ["Python", "Java", "Kotlin", "OpenERP/Odoo", "DDD", "Clean Architecture", "REST APIs"],
-    ai: ["OpenAI LLM integration", "Multilingual generation", "AI image generation", "Optimization algorithms"],
+    architecture: ["DDD", "Clean Architecture", "Microservices", "Distributed Systems", "REST APIs"],
+    backend: ["Python", "Django", "FastAPI", "Celery", "Asynchronous processing", "Java", "Kotlin", "OpenERP/Odoo"],
+    ai: ["LLM agents", "LangGraph", "RAG", "Structured outputs", "OpenAI LLM integration", "Multilingual generation", "AI image generation"],
     frontend: ["React.js", "TailwindCSS", "Alpine.js", "TypeScript"],
     infrastructure: ["AWS (EC2, S3)", "Docker", "Jenkins", "GitHub Actions", "Linux Admin"],
     databases: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Firebase"]
@@ -30,12 +30,12 @@ export const cvData = {
   experience: [
     {
       company: "Spoki",
-      start: { year: 2026, month: 2 },
+      start: { year: 2026, month: 1 },
       end: null as { year: number; month: number } | null,
       location: {
-        en: "Remote — Girona, Spain",
-        es: "Remoto — Girona, España",
-        fr: "À distance — Gérone, Espagne"
+        en: "Remote — Italy",
+        es: "Remoto — Italia",
+        fr: "À distance — Italie"
       },
       tech: ["Python", "OpenAI", "FastAPI", "Django"],
       role: {
@@ -45,17 +45,17 @@ export const cvData = {
       },
       highlights: {
         en: [
-          "Integrated OpenAI LLMs with strict output constraints and multilingual support into the core product.",
+          "Integrated OpenAI LLMs with strict output constraints and multilingual support into the core product, with asynchronous Redis/Celery flows behind the WhatsApp automation platform.",
           "Built a cross-repository data auto-fill feature (AI, backend, frontend) to cut onboarding friction.",
           "Added AI image-generation to the user workflow, from technical definition to production."
         ],
         es: [
-          "Integré LLMs de OpenAI con restricciones estrictas de salida y soporte multilingüe en el producto principal.",
+          "Integré LLMs de OpenAI con restricciones estrictas de salida y soporte multilingüe en el producto principal, con flujos asíncronos Redis/Celery detrás de la plataforma de automatización de WhatsApp.",
           "Desarrollé una funcionalidad de autocompletado de datos entre repositorios (IA, backend, frontend) para reducir la fricción de onboarding.",
           "Añadí generación de imágenes con IA al flujo del usuario, desde la definición técnica hasta producción."
         ],
         fr: [
-          "Intégré des LLM d'OpenAI avec des contraintes de sortie strictes et un support multilingue dans le produit principal.",
+          "Intégré des LLM d'OpenAI avec des contraintes de sortie strictes et un support multilingue dans le produit principal, avec des flux asynchrones Redis/Celery derrière la plateforme d'automatisation WhatsApp.",
           "Développé une fonctionnalité d'auto-remplissage de données inter-dépôts (IA, backend, frontend) pour réduire la friction d'onboarding.",
           "Ajouté la génération d'images par IA au parcours utilisateur, de la définition technique à la production."
         ]
@@ -78,15 +78,15 @@ export const cvData = {
       },
       highlights: {
         en: [
-          "Full ownership of web platform refactoring using PHP and DDD.",
+          "Full ownership of a production web platform: PHP/DDD refactoring, not just UX improvements.",
           "Improved UX with Alpine.js and TailwindCSS."
         ],
         es: [
-          "Responsabilidad total del refactor de la plataforma web con PHP y DDD.",
+          "Responsabilidad total de una plataforma web en producción: refactor PHP/DDD, no solo mejoras de UX.",
           "Mejoré la UX con Alpine.js y TailwindCSS."
         ],
         fr: [
-          "Responsabilité totale du refactoring de la plateforme web avec PHP et DDD.",
+          "Responsabilité totale d'une plateforme web en production : refactoring PHP/DDD, pas seulement des améliorations UX.",
           "Amélioré l'UX avec Alpine.js et TailwindCSS."
         ]
       }
@@ -94,7 +94,7 @@ export const cvData = {
     {
       company: "Gisce-TI",
       start: { year: 2021, month: 12 },
-      end: { year: 2026, month: 2 } as { year: number; month: number } | null,
+      end: { year: 2026, month: 1 } as { year: number; month: number } | null,
       location: {
         en: "Girona, Spain",
         es: "Girona, España",
@@ -108,17 +108,17 @@ export const cvData = {
       },
       highlights: {
         en: [
-          "Led management and development of native Android app (Kotlin/Java).",
+          "Led development of MeterApp, the native Android app (Kotlin/Java) for electricity-meter reading over Bluetooth and USB probes; used by 70% of clients when I left, with a 60% cut in reading time.",
           "Integrated MongoDB and Redis for real-time electricity meter data.",
           "Automated internal processes using Python for OpenERP."
         ],
         es: [
-          "Lideré la gestión y el desarrollo de una app nativa Android (Kotlin/Java).",
+          "Lideré el desarrollo de MeterApp, la app nativa Android (Kotlin/Java) de lectura de contadores eléctricos por Bluetooth y sondas USB; la usaba el 70 % de los clientes cuando me fui, con una mejora del 60 % en tiempo de lectura.",
           "Integré MongoDB y Redis para datos de contadores eléctricos en tiempo real.",
           "Automaticé procesos internos con Python para OpenERP."
         ],
         fr: [
-          "Dirigé la gestion et le développement d'une app Android native (Kotlin/Java).",
+          "Dirigé le développement de MeterApp, l'app Android native (Kotlin/Java) de relevé de compteurs électriques en Bluetooth et sondes USB ; utilisée par 70 % des clients à mon départ, avec 60 % de temps de relevé en moins.",
           "Intégré MongoDB et Redis pour les données de compteurs électriques en temps réel.",
           "Automatisé des processus internes avec Python pour OpenERP."
         ]
@@ -205,12 +205,35 @@ export const cvData = {
       level: { en: "B1 (Intermediate)", es: "B1 (Intermedio)", fr: "B1 (Intermédiaire)" }
     }
   ],
-  // TODO: add side projects here to enable the Projects section
-  // (it stays hidden while this array is empty).
-  projects: [] as {
-    name: string;
-    description: { en: string; es: string; fr: string };
-    tech: string[];
-    url?: string;
-  }[]
+  projects: [
+    {
+      name: "Job Match AI",
+      description: {
+        en: "AI job-search assistant that scores a CV against each job offer, extracts the details, detects the language and drafts tailored cover letters — running locally with Ollama, no CV leaves the machine.",
+        es: "Asistente de búsqueda de empleo con IA que puntúa un CV contra cada oferta, extrae los datos, detecta el idioma y redacta cartas adaptadas — en local con Ollama, el CV no sale de la máquina.",
+        fr: "Assistant de recherche d'emploi par IA qui note un CV face à chaque offre, extrait les informations, détecte la langue et rédige des lettres adaptées — en local avec Ollama, le CV ne quitte pas la machine."
+      },
+      tech: ["Python", "Django", "Celery", "React", "Ollama"],
+      url: "https://github.com/markusrc11/job-match-ai"
+    },
+    {
+      name: "FlowPilates",
+      description: {
+        en: "Pilates class booking and payments platform: Stripe checkout with verified webhooks, deduplication and reconciliation, concurrency-safe reservations and a production-readiness test suite. Engineering showcase is public; the product code is private.",
+        es: "Plataforma de reservas y pagos de clases de Pilates: checkout de Stripe con webhooks verificados, deduplicación y reconciliación, reservas seguras ante concurrencia y suite de tests orientada a producción. El showcase de ingeniería es público; el código del producto es privado.",
+        fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit est privé."
+      },
+      tech: ["FastAPI", "React", "PostgreSQL", "Redis", "Celery", "Stripe"],
+      url: "https://github.com/markusrc11/lainePilates-showcase"
+    },
+    {
+      name: "MeterApp (case study)",
+      description: {
+        en: "Android app for reading electricity meters in the field. Bluetooth probes got slow as readings grew, so we adapted a basic USB library instead of building from zero and kept both transports: 60% faster readings, used by 70% of clients.",
+        es: "App Android para leer contadores eléctricos en campo. Las sondas Bluetooth se volvían lentas al crecer las lecturas, así que adaptamos una librería USB básica en vez de construir desde cero y mantuvimos ambos transportes: 60 % menos tiempo de lectura, usada por el 70 % de los clientes.",
+        fr: "App Android de relevé de compteurs électriques sur le terrain. Les sondes Bluetooth devenaient lentes quand les relevés grossissaient : nous avons adapté une bibliothèque USB basique plutôt que de partir de zéro, en gardant les deux transports — 60 % de temps de relevé en moins, utilisée par 70 % des clients."
+      },
+      tech: ["Kotlin", "Java", "Android", "Bluetooth", "USB"]
+    }
+  ]
 };
