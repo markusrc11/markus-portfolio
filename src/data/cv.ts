@@ -5,7 +5,6 @@ export const cvData = {
     name: "Marc Ruiz",
     nickname: "@markusrc11",
     role: "Backend & AI Software Engineer",
-    location: "Saint-Julien-en-Genevois, France — near Geneva",
     contact: {
       email: "markusrc11@gmail.com",
       phone: "+34 661 755 451",

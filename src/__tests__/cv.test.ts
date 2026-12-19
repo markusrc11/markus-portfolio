@@ -8,7 +8,6 @@ describe("cvData shape", () => {
     const { personalInfo } = cvData;
     expect(personalInfo.name).toBeTruthy();
     expect(personalInfo.role).toBeTruthy();
-    expect(personalInfo.location).toBeTruthy();
     expect(personalInfo.contact.email).toBeTruthy();
     expect(personalInfo.contact.linkedin).toBeTruthy();
     expect(personalInfo.contact.github).toBeTruthy();
@@ -77,8 +76,8 @@ describe("cvData consistency with the corrected CV", () => {
     expect(gisce?.end).toEqual({ year: 2026, month: 1 });
   });
 
-  it("is based in Saint-Julien-en-Genevois, not Girona", () => {
-    expect(cvData.personalInfo.location).toContain("Saint-Julien-en-Genevois");
+  it("does not expose a personal location", () => {
+    expect(cvData.personalInfo).not.toHaveProperty("location");
   });
 
   it("shows projects localized for all three locales", () => {
