@@ -218,9 +218,9 @@ export const cvData = {
     {
       name: "FlowPilates",
       description: {
-        en: "Pilates class booking and payments platform: Stripe checkout with verified webhooks, deduplication and reconciliation, concurrency-safe reservations and a production-readiness test suite. The engineering showcase is public; the product code stays private ahead of its real launch.",
-        es: "Plataforma de reservas y pagos de clases de Pilates: checkout de Stripe con webhooks verificados, deduplicación y reconciliación, reservas seguras ante concurrencia y suite de tests orientada a producción. El showcase de ingeniería es público; el código del producto se mantiene privado de cara a su lanzamiento real.",
-        fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit reste privé en vue de son lancement réel."
+        en: "Pilates class booking and payments platform: Stripe checkout with verified webhooks, deduplication and reconciliation, concurrency-safe reservations and a production-readiness test suite. The engineering showcase is public; the product code is private ahead of a real future launch.",
+        es: "Plataforma de reservas y pagos de clases de Pilates: checkout de Stripe con webhooks verificados, deduplicación y reconciliación, reservas seguras ante concurrencia y suite de tests orientada a producción. El showcase de ingeniería es público; el código del producto es privado por futuro lanzamiento real.",
+        fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit est privé en vue d'un lancement réel à venir."
       },
       tech: ["FastAPI", "React", "PostgreSQL", "Redis", "Celery", "Stripe"],
       url: "https://github.com/markusrc11/lainePilates-showcase"
@@ -228,9 +228,9 @@ export const cvData = {
     {
       name: "MeterApp (case study)",
       description: {
-        en: "Android app field technicians use to read electricity meters through probes, over Bluetooth or USB cable. I led its development: when Bluetooth transfers slowed down as readings grew, we adapted a basic USB library and kept both options — 60% faster readings, and 70% of clients were using it when I left.",
-        es: "App Android que usan los técnicos de campo para leer contadores eléctricos con sondas, por Bluetooth o cable USB. Lideré su desarrollo: cuando las transferencias Bluetooth se volvieron lentas al crecer las lecturas, adaptamos una librería USB básica y mantuvimos ambas opciones — 60 % menos tiempo de lectura, y la usaba el 70 % de los clientes cuando me fui.",
-        fr: "App Android utilisée par les techniciens de terrain pour relever les compteurs électriques via des sondes, en Bluetooth ou par câble USB. J'ai dirigé son développement : quand les transferts Bluetooth sont devenus lents avec la taille des relevés, nous avons adapté une bibliothèque USB basique en gardant les deux options — 60 % de temps de relevé en moins, et 70 % des clients l'utilisaient à mon départ."
+        en: "Android app for reading electricity meters in the field, over Bluetooth or USB. It manages the routes with the meters to read and generates the data files used for billing. Used by 70% of clients when I left.",
+        es: "App Android para leer contadores eléctricos en campo, por Bluetooth o USB. Gestiona las rutas con los contadores a leer y genera los archivos con los datos que se usan para facturación. La usaba el 70 % de los clientes cuando me fui.",
+        fr: "App Android de relevé de compteurs électriques sur le terrain, en Bluetooth ou USB. Elle gère les tournées avec les compteurs à relever et génère les fichiers de données utilisés pour la facturation. Utilisée par 70 % des clients à mon départ."
       },
       tech: ["Kotlin", "Java", "Android", "Bluetooth", "USB"]
     }
