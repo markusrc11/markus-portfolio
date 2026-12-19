@@ -223,7 +223,7 @@ export const cvData = {
         fr: "Plateforme de réservation et de paiement de cours de Pilates : checkout Stripe avec webhooks vérifiés, déduplication et réconciliation, réservations sûres en concurrence et suite de tests orientée production. Le showcase d'ingénierie est public ; le code produit est privé en vue d'un lancement réel à venir."
       },
       tech: ["FastAPI", "React", "PostgreSQL", "Redis", "Celery", "Stripe"],
-      url: "https://github.com/markusrc11/lainePilates-showcase"
+      url: "https://github.com/markusrc11/FlowPilates-showcase"
     },
     {
       name: "MeterApp (case study)",
