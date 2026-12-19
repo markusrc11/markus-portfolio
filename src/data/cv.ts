@@ -228,9 +228,9 @@ export const cvData = {
     {
       name: "MeterApp (case study)",
       description: {
-        en: "Android app for reading electricity meters in the field, over Bluetooth or USB. It manages the routes with the meters to read and generates the data files used for billing. Used by 70% of clients when I left.",
-        es: "App Android para leer contadores eléctricos en campo, por Bluetooth o USB. Gestiona las rutas con los contadores a leer y genera los archivos con los datos que se usan para facturación. La usaba el 70 % de los clientes cuando me fui.",
-        fr: "App Android de relevé de compteurs électriques sur le terrain, en Bluetooth ou USB. Elle gère les tournées avec les compteurs à relever et génère les fichiers de données utilisés pour la facturation. Utilisée par 70 % des clients à mon départ."
+        en: "Android app for reading electricity meters in the field, over Bluetooth or USB. It manages the routes with the meters to read and generates the data files used for billing. Used by ~70% of clients when I left.",
+        es: "App Android para leer contadores eléctricos en campo, por Bluetooth o USB. Gestiona las rutas con los contadores a leer y genera los archivos con los datos que se usan para facturación. La usaba ~70 % de los clientes cuando me fui.",
+        fr: "App Android de relevé de compteurs électriques sur le terrain, en Bluetooth ou USB. Elle gère les tournées avec les compteurs à relever et génère les fichiers de données utilisés pour la facturation. Utilisée par ~70 % des clients à mon départ."
       },
       tech: ["Kotlin", "Java", "Android", "Bluetooth", "USB"]
     }
